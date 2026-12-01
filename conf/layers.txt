@@ -1,5 +1,5 @@
 bitbake,https://github.com/openembedded/bitbake.git,2.18,6e260eb6ab1631607ea414d9ff8ede1155faa5d9
-openembedded-core,https://github.com/openembedded/openembedded-core.git,wrynose,33a6bd6cc8a9a976902081642414bd67adc74879
+openembedded-core,https://github.com/openembedded/openembedded-core.git,wrynose,1dc4b90903b014a610c753ce0cc65b343a17796b
 meta-openembedded,https://github.com/openembedded/meta-openembedded.git,wrynose,c0fcd7cca3760ef24e087ac4a31b8f357cb204da
 meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,7d6c5a2b190881960aefb1e2299322b31aa04c5c
 meta-smartphone,https://github.com/shr-distribution/meta-smartphone.git,wrynose,HEAD
@@ -7,7 +7,7 @@ meta-webos-ports,https://github.com/webOS-ports/meta-webos-ports.git,wrynose,HEA
 meta-mecha-luneos,https://github.com/webOS-ports/meta-mecha-luneos.git,wrynose,HEAD
 meta-pine64-luneos,https://github.com/webOS-ports/meta-pine64-luneos.git,wrynose,HEAD
 meta-rpi-luneos,https://github.com/webOS-ports/meta-rpi-luneos.git,wrynose,HEAD
-meta-raspberrypi,https://github.com/agherzan/meta-raspberrypi.git,wrynose,919588393f41b48cb6c5d832aa35e58a19b6762d
+meta-raspberrypi,https://github.com/agherzan/meta-raspberrypi.git,wrynose,39feb5cd54a513e7864fe4e096bbdb4073e78b05
 meta-arm,https://git.yoctoproject.org/meta-arm.git,wrynose,673e8d7c5dcd14de58092eb73e6ecc5eee5c1735
 meta-rockchip,https://git.yoctoproject.org/meta-rockchip.git,wrynose,9d02575bfd9ca5e87c394f593f2bbdbdee914d4e
 meta-pgo,https://github.com/markyang92/meta-pgo.git,wrynose,b15a4e4d9031a925f6fe252dfaee47cb903b265e
