@@ -1,6 +1,6 @@
 bitbake,https://github.com/openembedded/bitbake.git,2.18,6e260eb6ab1631607ea414d9ff8ede1155faa5d9
 openembedded-core,https://github.com/openembedded/openembedded-core.git,wrynose,1dc4b90903b014a610c753ce0cc65b343a17796b
-meta-openembedded,https://github.com/openembedded/meta-openembedded.git,wrynose,c0fcd7cca3760ef24e087ac4a31b8f357cb204da
+meta-openembedded,https://github.com/openembedded/meta-openembedded.git,wrynose,e720cf76b3437f106682805e21e9dfcd0558d6ea
 meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,7d6c5a2b190881960aefb1e2299322b31aa04c5c
 meta-smartphone,https://github.com/shr-distribution/meta-smartphone.git,wrynose,HEAD
 meta-webos-ports,https://github.com/webOS-ports/meta-webos-ports.git,wrynose,HEAD
