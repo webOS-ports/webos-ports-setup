@@ -1,11 +1,11 @@
-bitbake,https://github.com/openembedded/bitbake.git,master,cb9e4d26cbb11fcf0c063366e3e3cba4fd642588
-openembedded-core,https://github.com/openembedded/openembedded-core.git,master,4b4fc6d149e030f8d2d60f6a4e44a44d56cb8082
-meta-openembedded,https://github.com/openembedded/meta-openembedded.git,master,68dc7cc37096b385941a6ead96212c5bb09aa367
-meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,56c0f8a141ad957b1a7510b2bb22fa9b7133f3b9
+bitbake,https://github.com/openembedded/bitbake.git,master,d9773f7a91b09d5ebe04549d300d0937bc626aff
+openembedded-core,https://github.com/openembedded/openembedded-core.git,master,09ba457b9f2bcbf4e44bb9d262c0e1b7f4b8a707
+meta-openembedded,https://github.com/openembedded/meta-openembedded.git,master,1166cc050a43850516305df02c5f3ea20d31a41a
+meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,f14c2bf9edaee9e9d59ba1ac69b3e3cbc82a5bd1
 meta-smartphone,https://github.com/shr-distribution/meta-smartphone.git,master,HEAD
 meta-webos-ports,https://github.com/webOS-ports/meta-webos-ports.git,master,HEAD
 meta-pine64-luneos,https://github.com/webOS-ports/meta-pine64-luneos.git,master,HEAD
 meta-rpi-luneos,https://github.com/webOS-ports/meta-rpi-luneos.git,master,HEAD
 meta-raspberrypi,https://github.com/agherzan/meta-raspberrypi.git,master,f4276b32d5e17af6737cb10f58366acc3f95ff3d
-meta-arm,https://git.yoctoproject.org/meta-arm.git,master,3aa2fc50b7573ef367d0bb356140727762279e0e
-meta-rockchip,https://git.yoctoproject.org/meta-rockchip.git,master,e08d8433686a9cbc7f94da03befb318296078c8d
+meta-arm,https://git.yoctoproject.org/meta-arm.git,master,89d606beca149b80b7dc7b4c0cb5fab66ce329b9
+meta-rockchip,https://git.yoctoproject.org/meta-rockchip.git,master,74b9b904e67dddc9b2d9db3f682838342fa49070
