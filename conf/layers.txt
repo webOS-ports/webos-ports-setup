@@ -1,11 +1,11 @@
 bitbake,https://github.com/openembedded/bitbake.git,2.20,7f7ae8cd58993a389adbd130b07ea5de8415d2f9
 openembedded-core,https://github.com/openembedded/openembedded-core.git,blacksail,28fa337f9075c8f991441e713cbf5a56d66737af
 meta-openembedded,https://github.com/openembedded/meta-openembedded.git,blacksail,a0413b03fe80a66a454e5364768d36cd1fdbeb7e
-meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,56c0f8a141ad957b1a7510b2bb22fa9b7133f3b9
+meta-qt6,https://code.qt.io/yocto/meta-qt6.git,6.12,f14c2bf9edaee9e9d59ba1ac69b3e3cbc82a5bd1
 meta-smartphone,https://github.com/shr-distribution/meta-smartphone.git,blacksail,HEAD
 meta-webos-ports,https://github.com/webOS-ports/meta-webos-ports.git,blacksail,HEAD
 meta-pine64-luneos,https://github.com/webOS-ports/meta-pine64-luneos.git,blacksail,HEAD
 meta-rpi-luneos,https://github.com/webOS-ports/meta-rpi-luneos.git,blacksail,HEAD
 meta-raspberrypi,https://github.com/agherzan/meta-raspberrypi.git,master,f4276b32d5e17af6737cb10f58366acc3f95ff3d
 meta-arm,https://git.yoctoproject.org/meta-arm.git,blacksail,5f432e5ac06f7679a58ae4da5df40e62d8ea3b35
-meta-rockchip,https://git.yoctoproject.org/meta-rockchip.git,master,e08d8433686a9cbc7f94da03befb318296078c8d
+meta-rockchip,https://git.yoctoproject.org/meta-rockchip.git,master,74b9b904e67dddc9b2d9db3f682838342fa49070
